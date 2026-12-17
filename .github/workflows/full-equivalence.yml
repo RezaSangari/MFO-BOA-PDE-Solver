@@ -9,21 +9,19 @@ jobs:
   full-equivalence:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    # GitHub runner fleet is heterogeneous: CPU model and BLAS threading
+    # GitHub runner fleet is heterogeneous: BLAS/OpenMP threading
     # differences produce about 1e-11 relative drift after 150 optimizer
     # iterations, exceeding the rtol=1e-12 equivalence tolerance on some
-    # runners (runs 3-5 failed; an unchanged re-run of 5 passed). Pin the
-    # numerical environment to a single-threaded AVX2 baseline so the
-    # result is reproducible across runners without loosening tolerances.
+    # runners (runs 3-5 failed; an unchanged re-run of 5 passed). Force a
+    # single-threaded numerical environment so reduction order is
+    # reproducible across runners without loosening tolerances.
     env:
       PYTHONHASHSEED: "0"
       OMP_NUM_THREADS: "1"
       OPENBLAS_NUM_THREADS: "1"
-      OPENBLAS_CORETYPE: Haswell
       MKL_NUM_THREADS: "1"
       NUMEXPR_NUM_THREADS: "1"
       VECLIB_MAXIMUM_THREADS: "1"
-      NPY_DISABLE_CPU_FEATURES: "AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL"
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python 3.12

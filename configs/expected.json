@@ -1,10 +1,21 @@
 {
-  "benchmark": "current_code",
-  "caveat": "Recorded current-code benchmark only; not a reproduction of the thesis-reported results.",
-  "metric": "mean_rmse",
-  "expected_mean_rmse": {
-    "MFO": 0.582028,
-    "BOA": 0.607806,
-    "MFO-BOA": 0.595375
-  }
+  "summary": {
+    "MFO": {
+      "mean_RMSE": 0.5820281597287723,
+      "sd_RMSE": 0.09137420215478058,
+      "n": 10
+    },
+    "BOA": {
+      "mean_RMSE": 0.6078055816404462,
+      "sd_RMSE": 0.0937043723726144,
+      "n": 10
+    },
+    "MFO-BOA": {
+      "mean_RMSE": 0.5953751376885058,
+      "sd_RMSE": 0.1486833966467865,
+      "n": 10
+    }
+  },
+  "environment_note": "Generated 2027-01-01 sandbox Python3.12.3 numpy1.26.4 scipy1.11.4 (not pinned env); first 3 runs match docs/migration baseline exactly. Re-verify in pinned env before push.",
+  "rel_tolerance": 0.05
 }

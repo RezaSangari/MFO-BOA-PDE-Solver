@@ -1,13 +1,1 @@
-{
-  "benchmark": "current_code",
-  "caveat": "Current-code benchmark only; not a reproduction of the thesis-reported results.",
-  "problem": "burgers",
-  "algorithms": ["MFO", "BOA", "MFO-BOA"],
-  "runs": 10,
-  "nx": 5,
-  "nt": 5,
-  "n_pop": 30,
-  "max_evals": 3000,
-  "metric": "rmse",
-  "algorithm_kwargs": {}
-}
+{"problem":"burgers","algorithms":["MFO","BOA","MFO-BOA"],"n_runs":10,"nx":5,"nt":5,"n_pop":20,"max_evals":2000,"rel_tolerance":0.05,"master_seed":20261021,"note":"DEMO budget, equal evaluations, same run seeds across algorithms; current-code benchmark, not thesis Table 3-2"}

@@ -1,0 +1,13 @@
+{
+  "benchmark": "current_code",
+  "caveat": "Current-code benchmark only; not a reproduction of the thesis-reported results.",
+  "problem": "burgers",
+  "algorithms": ["MFO", "BOA", "MFO-BOA"],
+  "runs": 10,
+  "nx": 5,
+  "nt": 5,
+  "n_pop": 30,
+  "max_evals": 3000,
+  "metric": "rmse",
+  "algorithm_kwargs": {}
+}

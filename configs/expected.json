@@ -1,0 +1,10 @@
+{
+  "benchmark": "current_code",
+  "caveat": "Recorded current-code benchmark only; not a reproduction of the thesis-reported results.",
+  "metric": "mean_rmse",
+  "expected_mean_rmse": {
+    "MFO": 0.582028,
+    "BOA": 0.607806,
+    "MFO-BOA": 0.595375
+  }
+}

@@ -1,7 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24222697.svg)](https://doi.org/10.5281/zenodo.24222697) [![CI](https://github.com/RezaSangari/MFO-BOA-PDE-Solver/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RezaSangari/MFO-BOA-PDE-Solver/actions/workflows/ci.yml)
 # MFO-BOA-PDE-Solver
 
-Hybrid Moth-Flame Optimization (MFO) + Butterfly Optimization Algorithm (BOA) with B-spline collocation for solving nonlinear partial differential equations. M.Sc. thesis code, Damghan University (2026).
+Hybrid Moth-Flame Optimization (MFO) + Butterfly Optimization Algorithm (BOA) with B-spline collocation for solving nonlinear partial differential equations. Code for the MSc thesis "Solving nonlinear PDEs with Moth-Flame and Butterfly metaheuristic and engineering applications" (Computer Science — Soft Computing & Artificial Intelligence, Damghan University; Supervisors: Sajjad Rahmani and Reza Pourgholi; Advisor: Saedeh Foadian; Defense: 1405/07/06; grade: Excellent).
 
 ## Current-code benchmark (reproducible)
 
@@ -18,9 +18,9 @@ Burgers, 10 runs/algorithm, equal budget (2,000 evaluations), same run seeds: MF
 - Discretizes with B-spline / cubic-spline collocation (`scipy.interpolate.BSpline`, `CubicSpline`).
 - `src/mfo_boa_pde/`: the solver as an installable package (public API `main`, `run_one`, `run_seed`); `notebook_code.py`: a thin launcher that runs the package; `diag_eansatz2.py`: E-ansatz diagnostic — `(1-e^(-t))` envelope + exact boundary condition `u(x,0) = sin(x)`.
 
-## Results
+## Thesis-reported results (not reproduced by current code)
 
-Burgers' equation: the hybrid MFO–BOA optimizer reduced RMSE by 62% versus standalone MFO and by 69% versus standalone BOA. Wilcoxon signed-rank tests: p = 0.003 versus MFO and p = 0.001 versus BOA. These results are from the M.Sc. thesis; this repository does not include a PINN baseline experiment.
+Thesis-reported only (not current performance): Burgers' equation hybrid MFO–BOA reduced RMSE by 62% versus standalone MFO and by 69% versus standalone BOA. Wilcoxon signed-rank tests: p = 0.003 versus MFO and p = 0.001 versus BOA. These results are from the M.Sc. thesis; this repository does not include a PINN baseline experiment.
 
 ![Mean RMSE on Burgers' equation over 30 independent runs (thesis Table 3-2)](docs/rmse-burgers.png)
 
